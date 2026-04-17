@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fnaudit"
+version = "0.1.0"
+description = "CLI for managing per-function security audit logs over C/C++ codebases"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Thomas Dullien" }]
+dependencies = [
+    "click>=8.1",
+]
+
+[project.scripts]
+fnaudit = "fnaudit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
